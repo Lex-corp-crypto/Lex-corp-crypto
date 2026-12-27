@@ -9,9 +9,15 @@
 <br />
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-lex--corp--crypto.github.io-00F5FF?style=for-the-badge&logoColor=060918)](https://lex-corp-crypto.github.io)
-[![Play Neon Orbit](https://img.shields.io/badge/🚀_Play_Game-Neon_Orbit_(iOS%2FAndroid%2FWeb)-FF2E93?style=for-the-badge)](https://lex-corp-crypto.github.io/neon-orbit/)
+[![Play Neon Orbit](https://img.shields.io/badge/🚀_Play_Game-Neon_Orbit_v2.0_(iOS%2FAndroid%2FWeb)-FF2E93?style=for-the-badge)](https://lex-corp-crypto.github.io/neon-orbit/)
 [![Email](https://img.shields.io/badge/✉️_Contact-abbatr108@gmail.com-7B2CBF?style=for-the-badge)](mailto:abbatr108@gmail.com)
 [![Location](https://img.shields.io/badge/📍_Bamako-Mali-00FF88?style=for-the-badge&labelColor=060918)](https://lex-corp-crypto.github.io)
+
+<br /><br />
+
+<a href="https://lex-corp-crypto.github.io">
+  <img width="92%" src="https://raw.githubusercontent.com/Lex-corp-crypto/Lex-corp-crypto.github.io/main/assets/portfolio-preview.svg" alt="Ouvrir le Portfolio Ultime d'Amadou H Traoré" />
+</a>
 
 </div>
 
