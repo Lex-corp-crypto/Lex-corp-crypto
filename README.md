@@ -42,7 +42,7 @@ I love bridging **Artificial Intelligence**, **African Low-Resource NLP (Bamanan
 
 | Project | Domain | Highlights | Links |
 | :--- | :--- | :--- | :---: |
-| **🚀 [Neon Orbit](https://github.com/Lex-corp-crypto/neon-orbit)** | Mobile Game (iOS / Android / Web) | 60 FPS cyberpunk roguelite arcade game in pure Flutter with 3 Titan bosses, upgrades, Daily Challenge & CI builds (APK + IPA + PWA). | [Play Live](https://lex-corp-crypto.github.io/neon-orbit/) • [Repo](https://github.com/Lex-corp-crypto/neon-orbit) |
+| **🦾 [Chrono Merc 3D](https://github.com/Lex-corp-crypto/neon-orbit)** | 3D Mobile Game (iOS / Android / WebGL) | Real-time 3D third-person cyber-mercenary shooter (Three.js + Capacitor) with articulated Cable-style 3D human operatives, Kinesis Shield, 5 skins, Synthwave BGM & 3 Warlord bosses. | [Play 3D Live](https://lex-corp-crypto.github.io/neon-orbit/) • [Repo](https://github.com/Lex-corp-crypto/neon-orbit) |
 | **🗣️ [Bambara Grammar-Aware MT](https://github.com/Lex-corp-crypto/bambara-grammar-aware-mt)** | AI / African NLP | French ↔ Bambara neural machine translation (NLLB-200 600M & Transformer) enhanced with POS tags + FastAPI & React demo. | [Repo](https://github.com/Lex-corp-crypto/bambara-grammar-aware-mt) |
 | **🏷️ [Bambara POS Tagging](https://github.com/Lex-corp-crypto/bambara-pos-tagging)** | NLP Research | Part-of-Speech tagging models and datasets pipeline dedicated to Bamanankan. | [Repo](https://github.com/Lex-corp-crypto/bambara-pos-tagging) |
 | **⚡ [Dev Context Switcher](https://github.com/Lex-corp-crypto/dev-context-switcher)** | Cross-Platform DevTool | Flutter application to capture, save, and instantly restore a complete developer workspace. | [Repo](https://github.com/Lex-corp-crypto/dev-context-switcher) |
