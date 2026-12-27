@@ -1,518 +1,147 @@
-# 👋 Hey, I'm Amadou H Traoré
+<div align="center">
 
-### 🤖 AI Student • Full-Stack Developer • Robotics & STEM • Tech Enthusiast
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:060918,50:00F5FF,100:FF2E93&height=200&section=header&text=Amadou%20H%20Traor%C3%A9&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Student%20%E2%80%A2%20African%20NLP%20%E2%80%A2%20Full-Stack%20%26%20Flutter%20%E2%80%A2%20Robotics%20%40%20RobotsMali&descAlignY=62&descSize=16" alt="Amadou H Traoré Header" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+Student;Full-Stack+Developer;AI+%26+Data+Science+Enthusiast;Robotics+%26+STEM+Trainer;Building+Ideas+Into+Real+Projects" alt="Typing SVG" />
-</p>
+<a href="https://lex-corp-crypto.github.io">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=3000&pause=900&color=00F5FF&center=true&vCenter=true&width=760&lines=Building+Intelligent+Systems+%26+Impactful+Software+from+Mali;Advancing+NLP+for+Bamanankan+%26+African+Languages;Shipping+Full-Stack+Web+%26+60+FPS+Flutter+Mobile+Apps;Teaching+AI%2C+Python+%26+Robotics+%40+RobotsMali" alt="Typing SVG" />
+</a>
 
----
+<br />
 
-## 🧑‍💻 About Me
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-lex--corp--crypto.github.io-00F5FF?style=for-the-badge&logoColor=060918)](https://lex-corp-crypto.github.io)
+[![Play Neon Orbit](https://img.shields.io/badge/🚀_Play_Game-Neon_Orbit_(iOS%2FAndroid%2FWeb)-FF2E93?style=for-the-badge)](https://lex-corp-crypto.github.io/neon-orbit/)
+[![Email](https://img.shields.io/badge/✉️_Contact-abbatr108@gmail.com-7B2CBF?style=for-the-badge)](mailto:abbatr108@gmail.com)
+[![Location](https://img.shields.io/badge/📍_Bamako-Mali-00FF88?style=for-the-badge&labelColor=060918)](https://lex-corp-crypto.github.io)
 
-I'm **Amadou H Traoré**, an Artificial Intelligence student at **Université Internationale Privée d’Excellence (UIE)** and a developer passionate about building practical solutions at the intersection of:
-
-* 🤖 Artificial Intelligence
-* 💻 Software Development
-* 🌐 Web Development
-* 📊 Data Science & Machine Learning
-* 🔌 Electronics
-* 🤖 Robotics
-* 🎓 STEM Education
-
-I enjoy taking an idea, understanding the problem behind it, and turning it into a **functional project**.
-
-My interests go from building web applications and APIs to experimenting with machine learning, networking, robotics and educational technologies.
-
-I'm particularly interested in the African tech ecosystem and in creating technologies that can be useful, accessible and adapted to local realities.
+</div>
 
 ---
 
-## 🏢 Currently Working At — RobotsMali
+## 👨‍💻 About Me
 
-I'm currently working with **RobotsMali**, where I contribute to activities around **STEM, robotics, programming, artificial intelligence and technology education**.
+I'm **Amadou H Traoré** (`@Lex-corp-crypto`), an Artificial Intelligence student at **Université Internationale Privée d’Excellence (UIE)** and a **STEM & Robotics Trainer at RobotsMali**, based in **Bamako, Mali 🇲🇱**.
 
-My work includes helping learners discover and understand technologies through practical projects and hands-on activities.
+I love bridging **Artificial Intelligence**, **African Low-Resource NLP (Bamanankan)**, **Full-Stack & Cross-Platform Mobile Engineering**, and **Robotics** to turn ambitious ideas into shipped, real-world products.
 
-I have also been involved in **STEM & Robotics training programs**, including activities around:
+> *"Technology becomes more powerful when you can teach someone else how to use it."*
 
-* 🐍 Python
-* 📊 Data Science
-* 🤖 Artificial Intelligence
-* 🔢 NumPy
-* 🐼 Pandas
-* 📈 Matplotlib
-* 🌐 Web Development
-* 🤖 Robotics
-* 💡 Project-based learning
-
-One of the things I particularly enjoy is making complex technical concepts understandable to beginners.
-
-> **Technology becomes more powerful when you can teach someone else how to use it.**
+- 🔭 Currently building: **African NLP pipelines (Bamanankan MT & POS Tagging)**, **Flutter mobile games & dev tools**, and **intelligent web platforms**
+- 🏢 Teaching & mentoring at **RobotsMali**: Python, Data Science, AI, Web Development & Robotics
+- 🐧 Daily driver: **Pop!_OS Linux**
+- ⚡ Fun facts: **Karate practitioner 🥋** • **Anime & Manga enthusiast 🎌** • **Learn-by-building engineer 🚀**
 
 ---
 
-# 🎓 Education
+## 🏆 Featured Flagship Projects
 
-### Université Internationale Privée d’Excellence — UIE
-
-**Bachelor / Licence — Artificial Intelligence**
-
-Currently studying Artificial Intelligence with a strong interest in:
-
-* Machine Learning
-* Deep Learning
-* Mathematics for AI
-* Data Science
-* Computer Science
-* Algorithms
-* Software Engineering
-* Networking
+| Project | Domain | Highlights | Links |
+| :--- | :--- | :--- | :---: |
+| **🚀 [Neon Orbit](https://github.com/Lex-corp-crypto/neon-orbit)** | Mobile Game (iOS / Android / Web) | 60 FPS cyberpunk roguelite arcade game in pure Flutter with 3 Titan bosses, upgrades, Daily Challenge & CI builds (APK + IPA + PWA). | [Play Live](https://lex-corp-crypto.github.io/neon-orbit/) • [Repo](https://github.com/Lex-corp-crypto/neon-orbit) |
+| **🗣️ [Bambara Grammar-Aware MT](https://github.com/Lex-corp-crypto/bambara-grammar-aware-mt)** | AI / African NLP | French ↔ Bambara neural machine translation (NLLB-200 600M & Transformer) enhanced with POS tags + FastAPI & React demo. | [Repo](https://github.com/Lex-corp-crypto/bambara-grammar-aware-mt) |
+| **🏷️ [Bambara POS Tagging](https://github.com/Lex-corp-crypto/bambara-pos-tagging)** | NLP Research | Part-of-Speech tagging models and datasets pipeline dedicated to Bamanankan. | [Repo](https://github.com/Lex-corp-crypto/bambara-pos-tagging) |
+| **⚡ [Dev Context Switcher](https://github.com/Lex-corp-crypto/dev-context-switcher)** | Cross-Platform DevTool | Flutter application to capture, save, and instantly restore a complete developer workspace. | [Repo](https://github.com/Lex-corp-crypto/dev-context-switcher) |
+| **🌱 [MALIAGRI AI](https://github.com/Lex-corp-crypto/MALIAGRI_AI)** | AI for Africa / AgriTech | Smart agriculture platform leveraging AI for Malian & African agricultural ecosystems. | [Repo](https://github.com/Lex-corp-crypto/MALIAGRI_AI) |
+| **💬 [Chat-NEXUS](https://github.com/Lex-corp-crypto/Chat-NEXUS)** | Full-Stack TypeScript | Modern real-time communication platform built with TypeScript. | [Repo](https://github.com/Lex-corp-crypto/Chat-NEXUS) |
+| **🌐 [Interactive Portfolio](https://lex-corp-crypto.github.io)** | Web / TypeScript / Vite | Live 60 FPS neural network canvas, interactive Pop!_OS shell, bilingual FR/EN showcase. | [Visit Site](https://lex-corp-crypto.github.io) |
 
 ---
 
-# 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-## 💻 Programming Languages
+<div align="center">
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-</p>
+### 🧠 Artificial Intelligence, Data & NLP
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
----
+### ⚡ Mobile, Web & Backend Engineering
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-## 🌐 Web Development
+### 🤖 Systems, Robotics & DevOps
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Pop!_OS](https://img.shields.io/badge/Pop!__OS-48B9C7?style=for-the-badge&logo=popos&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### Frontend
-
-* HTML5
-* CSS3
-* JavaScript
-* Responsive Web Design
-
-### Backend
-
-* Python
-* Django
-* PHP
-* Laravel
-* Livewire
-* Node.js
-* REST APIs
-
-### Tools
-
-* Vite
-* npm
-* Composer
-* Laragon
-* XAMPP
-* ngrok
+</div>
 
 ---
 
-# 🤖 Artificial Intelligence & Machine Learning
-
-I'm particularly interested in understanding **how machine learning algorithms work**, not just using them as black boxes.
-
-### Machine Learning
-
-* Supervised Learning
-* Classification
-* Regression
-* Support Vector Machines
-* Decision Trees
-* Random Forest
-* Gradient Boosting
-* Logistic Regression
-* Model evaluation
-* Feature engineering
-* Pipelines
-
-### Data Science
-
-* NumPy
-* Pandas
-* Matplotlib
-* Data preprocessing
-* Data visualization
-* Statistical concepts
-* Linear algebra for ML
-* Probability
-* Regression
-* Interpolation
-
-### Deep Learning / NLP
-
-Currently exploring:
-
-* PyTorch
-* BiLSTM
-* NLP
-* Part-of-Speech Tagging
-* Transformer architectures
-* XLM-RoBERTa
-* Multilingual NLP
-
-One of my research interests is the possibility of working on **Part-of-Speech Tagging for Bamanankan**, with the goal of contributing to NLP resources for local African languages.
-
----
-
-# 🌍 Research Interests
-
-My current interests include:
-
-### 🧠 Artificial Intelligence
-
-Building intelligent systems that solve concrete problems.
-
-### 🗣️ Natural Language Processing
-
-Especially:
-
-* Low-resource languages
-* African languages
-* Bamanankan NLP
-* POS Tagging
-* Text classification
-* Multilingual models
-
-### 📊 Machine Learning
-
-Understanding and implementing classical ML algorithms before moving deeper into modern deep learning architectures.
-
-### 🤖 Robotics
-
-Combining software, electronics and AI to create intelligent physical systems.
-
----
-
-
-# 🧪 AI / ML Experiments
-
-I've worked with several classical machine-learning approaches, including:
-
-```text
-SVM
-├── Linear Kernel
-├── Polynomial Kernel
-├── RBF Kernel
-└── Classification
-
-Decision Trees
-Random Forest
-Gradient Boosting
-Logistic Regression
-Linear Regression
-```
-
-I'm especially interested in understanding **why an algorithm behaves the way it does**, rather than simply calling a library function.
-
----
-
-# 🌐 Networking
-
-I also have a background in networking and hold a **CCNA certification**.
-
-Areas I've worked with include:
-
-* OSI Model
-* TCP/IP
-* IPv4
-* IPv6
-* DHCP
-* Network addressing
-* Subnetting
-* Packet Tracer
-* Network configuration
-* Basic network troubleshooting
-
-I've used **Cisco Packet Tracer** for network simulations and practical exercises.
-
----
-
-# 🔌 Electronics & Robotics
-
-Beyond software, I'm interested in the physical side of technology.
-
-My interests include:
-
-* Electronics
-* Robotics
-* Sensors
-* Microcontrollers
-* Automation
-* Hardware/software integration
-* STEM education
-
-This is also one of the reasons my work with **RobotsMali** is particularly important to me.
-
----
-
-# 👨‍🏫 Teaching & STEM
-
-One of the things that differentiates my profile is that I don't only build technology — I also enjoy **teaching it**.
-
-Through STEM and robotics activities, I've worked with learners on subjects such as:
-
-* Programming
-* Web development
-* Python
-* Artificial Intelligence
-* Data Science
-* Robotics
-* Electronics
-* Mathematics applied to technology
-
-My teaching philosophy is simple:
-
-> **Learn → Build → Experiment → Explain → Improve**
-
-I believe the best way to understand technology is to build something with it.
-
----
-
-# 🏆 Activities & Leadership
-
-Beyond development, I've been involved in university and technology-related activities.
-
-### University & Community
-
-* Student staff in computer-related activities
-* Member of the BDE
-* Member of the university computer club
-* Responsible for competitions and demonstrations
-* Participation in technology/community activities
-* STEM and robotics education
-
-### Digital Day AI Competition
-
-I was involved in organizing **Digital Day AI**, an AI-focused competition centered around using artificial intelligence to create innovative websites and visual content.
-
-The event brought together:
-
-* AI
-* Web development
-* Creativity
-* Teamwork
-* Innovation
-
----
-
-# 🧰 My Development Environment
-
-### Operating Systems
-
-* Linux
-* Pop!_OS
-* Windows
-
-### Development Tools
-
-* VS Code
-* Git
-* GitHub
-* GitHub Pages
-* Terminal
-* Docker / development environments
-* Packet Tracer
-
-### Other Tools
-
-* Laragon
-* XAMPP
-* Composer
-* npm
-* Vite
-* ngrok
-* uv
-
----
-
-# 📚 Currently Learning
-
-My learning path is constantly evolving.
-
-Currently, I'm particularly interested in:
-
-```text
-Artificial Intelligence
-       ↓
-Machine Learning
-       ↓
-Deep Learning
-       ↓
-Natural Language Processing
-       ↓
-Transformers
-       ↓
-Multilingual / African NLP
-```
-
-Alongside this, I'm continuing to improve my:
-
-* Software architecture
-* Backend development
-* Frontend development
-* Data Science
-* PyTorch
-* NLP
-* Linux
-* Networking
-* Robotics
-
----
-
-# 🎯 Long-Term Goals
-
-My goal isn't simply to become "a programmer".
-
-I want to become an engineer capable of moving across several layers of technology:
-
+<details>
+<summary><b>🌍 Vision, Research Interests & RobotsMali STEM Impact (Click to expand)</b></summary>
+<br />
+
+### 🧠 Engineering Vision
 ```text
                     ┌──────────────┐
-                    │      AI      │
+                    │  AI & NLP    │
                     └──────┬───────┘
                            │
               ┌────────────┴────────────┐
               │                         │
         ┌─────▼─────┐             ┌─────▼─────┐
-        │  Software │             │ Robotics  │
+        │ Full-Stack│             │ Robotics  │
+        │  & Mobile │             │  & STEM   │
         └─────┬─────┘             └─────┬─────┘
               │                         │
               └──────────┬──────────────┘
                          │
-                    ┌────▼────┐
-                    │Electronics│
-                    └──────────┘
+              ┌──────────▼──────────┐
+              │ Real Impact in Mali │
+              │     & Africa 🌍     │
+              └─────────────────────┘
 ```
 
-I want to work on projects where **software, AI, hardware and real-world problems meet**.
+- **African Low-Resource NLP:** Bamanankan POS tagging, neural machine translation (NLLB-200, XLM-RoBERTa, BiLSTM), open datasets.
+- **RobotsMali STEM Training:** Teaching Python, NumPy, Pandas, Matplotlib, AI fundamentals, Web Dev, and project-based Robotics.
+- **High-Impact Sectors:** AgriTech (`MALIAGRI_AI`), HealthTech (`diabete-predictor-pro`), EdTech (`live-quiz`, `python-english-lab`), and Developer Tools (`dev-context-switcher`).
+
+</details>
 
 ---
 
-# 🌍 Vision
+## 📊 GitHub Analytics & Activity
 
-Coming from Mali, I'm particularly interested in technology that can have a real impact in Africa.
+<div align="center">
 
-I believe there is huge potential in areas such as:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lex-corp-crypto/Lex-corp-crypto/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lex-corp-crypto/Lex-corp-crypto/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Lex-corp-crypto/Lex-corp-crypto/output/github-contribution-grid-snake-dark.svg" />
+</picture>
 
-* AI for African languages
-* Education technology
-* Smart agriculture
-* Healthcare technology
-* Local digital services
-* Robotics education
-* Intelligent automation
-* African datasets and AI research
+<br />
 
-My ambition is to contribute to this ecosystem rather than simply consume technologies developed elsewhere.
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Lex-corp-crypto&show_icons=true&theme=tokyonight&hide_border=true&bg_color=060918&title_color=00F5FF&icon_color=FF2E93" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lex-corp-crypto&layout=compact&theme=tokyonight&hide_border=true&bg_color=060918&title_color=00F5FF" alt="Top Languages" />
 
----
+<br />
 
-# 📊 GitHub Stats
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Lex-corp-crypto&theme=tokyonight&hide_border=true&background=060918&ring=00F5FF&fire=FF2E93&currStreakLabel=00F5FF" alt="GitHub Streak" />
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Lex-corp-crypto&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lex-corp-crypto&theme=tokyonight&hide_border=true" />
-</p>
+</div>
 
 ---
 
-# 💻 Tech Stack
+<div align="center">
 
-```text
-Languages
-├── Python
-├── C
-├── C++
-├── Java
-├── PHP
-└── JavaScript
+### 🚀 Build. Learn. Teach. Ship.
 
-Web
-├── HTML
-├── CSS
-├── JavaScript
-├── Django
-├── Laravel
-├── Livewire
-└── Node.js
+*Explore the interactive portfolio at **[lex-corp-crypto.github.io](https://lex-corp-crypto.github.io)** or try **[Neon Orbit](https://lex-corp-crypto.github.io/neon-orbit/)**!*
 
-AI / Data
-├── NumPy
-├── Pandas
-├── Matplotlib
-├── Scikit-learn
-├── PyTorch
-├── Machine Learning
-└── NLP
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E93,50:00F5FF,100:060918&height=110&section=footer" alt="Footer" />
 
-Tools
-├── Git
-├── GitHub
-├── VS Code
-├── Linux
-├── Vite
-├── npm
-├── Composer
-├── Laragon
-├── XAMPP
-└── Packet Tracer
-
-Other
-├── Robotics
-├── Electronics
-├── Networking
-└── STEM Education
-```
-
----
-
-# ⚡ Fun Facts
-
-* 🤖 I like combining **AI + software + hardware**.
-* 🐍 Python is one of my main languages for AI and data work.
-* 🌐 I enjoy building complete web applications, not only interfaces.
-* 🧠 I'm interested in NLP for African languages.
-* 🤖 I work around robotics and STEM education.
-* 🐧 I'm a Linux user and currently use **Pop!_OS**.
-* 🎮 I enjoy programming projects and experimenting with technologies.
-* 📚 I like learning by actually building things.
-* 🥋 I practice karate.
-* 🎌 I'm also an anime/manga enthusiast.
-
----
-
-# 📫 Let's Connect
-
-If you're interested in:
-
-* Artificial Intelligence
-* Machine Learning
-* Robotics
-* STEM Education
-* Web Development
-* African NLP
-* Open Source
-* Technology in Africa
-
-feel free to explore my repositories and follow my journey.
-
----
-
-<p align="center">
-
-### 🚀 Build. Learn. Experiment. Share.
-
-**Turning ideas into technology.**
-
-</p>
+</div>
